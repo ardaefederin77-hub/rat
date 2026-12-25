@@ -13,11 +13,11 @@
   "author": "t",
   "type": "commonjs",
   "main": "rat",
-  "scripts": {“test”: “echo \”Error: no test specified\” && exit 1",
-
-“start”: “node index.js”,
-
-“build”: “npm install”},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "build": "npm install"
+  },
   "dependencies": {
     "cors": "^2.8.6",
     "cros": "^1.1.0",
